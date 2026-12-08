@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:m262-final@fall2026-planner
-DTSTAMP:20261207T115144Z
+DTSTAMP:20261208T115147Z
 DTSTART;TZID=America/Toronto:20261209T090000
 DTEND;TZID=America/Toronto:20261209T120000
 SUMMARY:MATH 262: Final exam
@@ -35,7 +35,7 @@ DESCRIPTION:Formal exam. McGill Sports Complex\, Field House\, rows 1 to 24
 END:VEVENT
 BEGIN:VEVENT
 UID:m263-final@fall2026-planner
-DTSTAMP:20261207T115144Z
+DTSTAMP:20261208T115147Z
 DTSTART;TZID=America/Toronto:20261216T090000
 DTEND;TZID=America/Toronto:20261216T120000
 SUMMARY:MATH 263: Final exam
@@ -46,20 +46,8 @@ DESCRIPTION:Formal exam. McGill Sports Complex\, Field House\, rows 1 to 23
  hedule with room locations (Nov 27)
 END:VEVENT
 BEGIN:VEVENT
-UID:c208-final@fall2026-planner
-DTSTAMP:20261207T115144Z
-DTSTART;TZID=America/Toronto:20261207T140000
-DTEND;TZID=America/Toronto:20261207T170000
-SUMMARY:COMP 208: Final exam
-LOCATION:McGill Sports Complex\, Field House
-DESCRIPTION:Formal exam. McGill Sports Complex\, Field House\, rows 24 to 3
- 5 (all last names). Bring your McGill ID. Counts at least 36%\, up to 72% 
- depending on your midterms.\n\nWorth 36% of the course grade.\n\nSource: M
- cGill December 2026 final exam schedule with room locations (Nov 27)
-END:VEVENT
-BEGIN:VEVENT
 UID:my-eval-bien200@fall2026-planner
-DTSTAMP:20261207T115144Z
+DTSTAMP:20261208T115147Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 TRANSP:TRANSPARENT
@@ -70,7 +58,7 @@ DESCRIPTION:Time: 23:59\n\nMercury course evaluation (anonymous). Open it f
 END:VEVENT
 BEGIN:VEVENT
 UID:my-eval-comp208@fall2026-planner
-DTSTAMP:20261207T115144Z
+DTSTAMP:20261208T115147Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 TRANSP:TRANSPARENT
@@ -81,7 +69,7 @@ DESCRIPTION:Time: 23:59\n\nMercury course evaluation (anonymous). Open it f
 END:VEVENT
 BEGIN:VEVENT
 UID:my-ebill-pay-1231@fall2026-planner
-DTSTAMP:20261207T115144Z
+DTSTAMP:20261208T115147Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 TRANSP:TRANSPARENT
